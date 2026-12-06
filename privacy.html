@@ -43,15 +43,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
 </div></header>
 <main><div class="wrap">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: November 25, 2026</p>
-<p>DawaCheck ("the app") helps you compare medicine prices in India and find cheaper, government-verified alternatives. This page explains what data the app and this website handle, why, where it is stored and for how long.</p>
+<p class="updated">Last updated: December 6, 2026</p>
+<p>DawaCheck ("the app") helps you compare medicine prices in India and see the official Jan Aushadhi (PMBJP) price for the same salt. This page explains what data the app and this website handle, why, where it is stored and for how long.</p>
 <h2>Signing in is required</h2>
-<p>You sign in with your Google account before the app can be used. This keeps the daily free allowance of checks fair for everyone and prevents automated abuse. Google confirms your identity to our server, which verifies it independently. Accounts created earlier with a verified phone number continue to work.</p>
+<p>You sign in with your Google account before the app can be used. This keeps the daily free allowance of checks fair for everyone and prevents automated abuse. Google confirms your identity to our server, which verifies it independently. Phone-number sign-in was removed in December 2026.</p>
 <h2>What we collect</h2>
 <ul>
   <li><strong>Google account info:</strong> your Google account ID, name, email address and profile photo, received from Google when you sign in.</li>
   <li><strong>Check count:</strong> how many checks you have used, to enforce the free daily allowance and any paid check balance. So that checking the same medicine again on the same day does not use another check, we also keep a one-way coded fingerprint of each medicine you checked today (never the medicine name itself); these are discarded the next day.</li>
-  <li><strong>Phone number (earlier accounts only):</strong> accounts created before Google sign-in keep the phone number they were verified with.</li>
+  <li><strong>Phone number (earlier accounts only):</strong> accounts created before Google sign-in still hold the phone number they were verified with, until the account is deleted.</li>
   <li><strong>Search queries:</strong> when you search for a medicine by name, that text is sent to our server to look up prices.</li>
   <li><strong>Photos (camera/gallery scan):</strong> when you use the scan feature, the photo is sent securely (HTTPS) to our server, which forwards it to Google's Gemini AI to identify the medicine. DawaCheck does not store the photo after the request completes.</li>
   <li><strong>My List:</strong> medicines you save, with an optional batch number you type in, and a price snapshot of each item when it was added (used for your savings history; the snapshot stays in your savings history after you remove the item from My List, until you delete your account).</li>
@@ -75,8 +75,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
 <ul>
   <li><strong>Render</strong> runs our application servers.</li>
   <li><strong>Supabase</strong> hosts our database, in its Mumbai (India) region.</li>
-  <li><strong>Cloudflare</strong> sits in front of our servers for security and reliability.</li>
-  <li><strong>Google</strong>: Google Sign-In (identity), Gemini AI (processes photos you scan and text you search, which may involve a Google Search), Google Play Billing (purchases), Firebase (phone verification for accounts that use a phone number) and Google Fonts (this website). See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+  <li><strong>Cloudflare</strong> provides the DNS for dawacheck.in.</li>
+  <li><strong>Google</strong>: Google Sign-In (identity), Gemini AI (processes photos you scan and text you search, which may involve a Google Search), Google Play Billing (purchases) and Google Fonts (this website). See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
   <li><strong>Hostinger</strong> handles email sent to support@dawacheck.in.</li>
   <li>Google Maps opens only if you tap "Find a Kendra near me"; DawaCheck shares nothing with it beyond following a link.</li>
 </ul>
