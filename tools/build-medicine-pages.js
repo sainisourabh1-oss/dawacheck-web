@@ -216,7 +216,7 @@ jaSorted.forEach((p, i) => {
   const slug = jaSlugs[i];
   const brands = brandsByJa.get(p) || [];
   const body = `<h1>${esc(p.name)}</h1>
-<p class="sub">Jan Aushadhi generic medicine price</p>
+<p class="sub">Jan Aushadhi (PMBJP) price</p>
 <div class="card"><div class="row"><div><b>${tg.jaHead}</b><br><span class="note">${esc(p.unit)}</span></div><div class="price ja">${inr(p.mrp)}</div></div></div>
 ${brands.length ? `<h2>Branded medicines with the same salt</h2><ul>${brands.map((b) => `<li><a href="../medicines/${b.slug}.html">${esc(b.m.brand)}</a></li>`).join("")}</ul>` : ""}
 <p>Available at Jan Aushadhi Kendras (government generic medicine stores). Stock varies by store.</p>
